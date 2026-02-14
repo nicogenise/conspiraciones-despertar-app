@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autorizacion completada - Conspiraciones y Despertar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: #141414;
+            border: 1px solid #222;
+            border-radius: 16px;
+            padding: 48px;
+            text-align: center;
+            max-width: 500px;
+        }
+        .card .icon { font-size: 3rem; margin-bottom: 16px; }
+        .card h1 { font-size: 1.5rem; color: #fff; margin-bottom: 12px; }
+        .card p { color: #888; line-height: 1.6; margin-bottom: 20px; }
+        .card a {
+            display: inline-block;
+            padding: 10px 24px;
+            background: #ff4444;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .code-display {
+            background: #0a0a0a;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 16px 0;
+            font-family: monospace;
+            font-size: 0.85rem;
+            color: #4ade80;
+            word-break: break-all;
+        }
+    </style>
+    <script>
+        window.addEventListener('load', function() {
+            const params = new URLSearchParams(window.location.search);
+            const code = params.get('code');
+            const error = params.get('error');
+            const codeEl = document.getElementById('auth-code');
+            const statusEl = document.getElementById('status-msg');
+
+            if (error) {
+                statusEl.textContent = 'Hubo un error en la autorizacion: ' + error;
+                statusEl.style.color = '#ff4444';
+                codeEl.style.display = 'none';
+            } else if (code) {
+                codeEl.textContent = 'Codigo de autorizacion recibido correctamente.';
+                statusEl.textContent = 'La aplicacion ha sido autorizada. Puede cerrar esta ventana.';
+            } else {
+                statusEl.textContent = 'No se recibio codigo de autorizacion.';
+                codeEl.style.display = 'none';
+            }
+        });
+    </script>
+</head>
+<body>
+    <div class="card">
+        <div class="icon">&#10003;</div>
+        <h1>Autorizacion de TikTok</h1>
+        <p id="status-msg">Procesando autorizacion...</p>
+        <div id="auth-code" class="code-display">Esperando respuesta...</div>
+        <a href="/">Volver al inicio</a>
+    </div>
+</body>
+</html>

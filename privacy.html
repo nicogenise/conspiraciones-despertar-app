@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politica de Privacidad - Conspiraciones y Despertar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1a0a2e 0%, #0d1b2a 50%, #0a0a0a 100%);
+        }
+        .header h1 { font-size: 2rem; color: #fff; }
+        .header p { color: #888; margin-top: 8px; }
+        .header a { color: #ff4444; text-decoration: none; }
+        .content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .content h2 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin: 30px 0 12px;
+            border-left: 4px solid #ff4444;
+            padding-left: 12px;
+        }
+        .content p, .content li {
+            line-height: 1.7;
+            color: #bbb;
+            margin-bottom: 10px;
+        }
+        .content ul { padding-left: 20px; }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid #1a1a1a;
+            color: #555;
+            font-size: 0.85rem;
+        }
+        footer a { color: #888; text-decoration: none; margin: 0 12px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Politica de Privacidad</h1>
+        <p>Ultima actualizacion: 13 de febrero de 2026</p>
+        <p style="margin-top: 12px;"><a href="/">Volver al inicio</a></p>
+    </div>
+
+    <div class="content">
+        <h2>1. Introduccion</h2>
+        <p>Esta Politica de Privacidad describe como la aplicacion "Conspiraciones y Despertar" ("la App", "nosotros") recopila, usa y protege la informacion en relacion con el uso de la API de TikTok (Content Posting API).</p>
+
+        <h2>2. Informacion que recopilamos</h2>
+        <p>La App recopila y procesa la siguiente informacion minima necesaria para su funcionamiento:</p>
+        <ul>
+            <li><strong>Token de acceso de TikTok:</strong> Se obtiene mediante el flujo de autorizacion OAuth 2.0 de TikTok. Se utiliza exclusivamente para publicar contenido en la cuenta autorizada.</li>
+            <li><strong>Identificador de usuario de TikTok (open_id):</strong> Proporcionado por TikTok durante la autorizacion para identificar la cuenta destino.</li>
+        </ul>
+        <p>La App <strong>NO</strong> recopila:</p>
+        <ul>
+            <li>Informacion personal identificable de terceros</li>
+            <li>Datos de contacto, ubicacion o demograficos</li>
+            <li>Historial de navegacion o actividad en TikTok</li>
+            <li>Contenido de otros usuarios</li>
+            <li>Datos financieros o de pago</li>
+        </ul>
+
+        <h2>3. Uso de la informacion</h2>
+        <p>La informacion recopilada se utiliza exclusivamente para:</p>
+        <ul>
+            <li>Autenticar la conexion con la cuenta de TikTok del propietario del canal</li>
+            <li>Subir y publicar videos generados automaticamente en la cuenta autorizada</li>
+            <li>Verificar el estado de publicacion de los videos subidos</li>
+        </ul>
+
+        <h2>4. Almacenamiento y seguridad</h2>
+        <p>Los tokens de acceso se almacenan de forma segura en un sistema de automatizacion protegido (n8n Cloud) con las siguientes medidas:</p>
+        <ul>
+            <li>Los tokens se almacenan en variables de configuracion cifradas</li>
+            <li>No se almacenan en repositorios de codigo publicos</li>
+            <li>Se renuevan automaticamente mediante refresh tokens</li>
+            <li>El acceso esta limitado exclusivamente al propietario del canal</li>
+        </ul>
+
+        <h2>5. Compartir informacion con terceros</h2>
+        <p>La App <strong>NO</strong> comparte, vende, alquila ni transfiere ninguna informacion a terceros. Los datos solo se transmiten entre:</p>
+        <ul>
+            <li>La plataforma de automatizacion (n8n Cloud) y la API de TikTok</li>
+            <li>Google Drive (para almacenamiento de videos) y la API de TikTok (para publicacion)</li>
+        </ul>
+
+        <h2>6. Permisos de TikTok</h2>
+        <p>La App solicita los siguientes permisos (scopes) de TikTok:</p>
+        <ul>
+            <li><strong>video.publish:</strong> Permite publicar videos en la cuenta autorizada</li>
+            <li><strong>video.upload:</strong> Permite cargar archivos de video a TikTok</li>
+        </ul>
+        <p>Estos permisos se utilizan unicamente para el proposito descrito. La App no solicita permisos de lectura de datos de usuarios, mensajes, seguidores u otra informacion.</p>
+
+        <h2>7. Retencion de datos</h2>
+        <p>Los tokens de acceso se mantienen activos mientras la App este en uso. El usuario puede revocar el acceso en cualquier momento desde la configuracion de TikTok, lo cual invalida inmediatamente todos los tokens almacenados.</p>
+
+        <h2>8. Derechos del usuario</h2>
+        <p>El usuario tiene derecho a:</p>
+        <ul>
+            <li>Revocar el acceso de la App en cualquier momento desde TikTok</li>
+            <li>Solicitar la eliminacion de cualquier dato almacenado</li>
+            <li>Conocer que datos se almacenan y como se utilizan</li>
+        </ul>
+
+        <h2>9. Menores de edad</h2>
+        <p>La App no esta dirigida a menores de 18 anos y no recopila intencionalmente informacion de menores.</p>
+
+        <h2>10. Cambios a esta politica</h2>
+        <p>Nos reservamos el derecho de actualizar esta Politica de Privacidad. Cualquier cambio se publicara en esta pagina con la fecha de actualizacion correspondiente.</p>
+
+        <h2>11. Contacto</h2>
+        <p>Para consultas sobre esta politica de privacidad o el manejo de datos:</p>
+        <ul>
+            <li>Email: contacto@nicolasgenise.org</li>
+            <li>Sitio web: <a href="/" style="color:#ff4444;">conspiraciones-despertar-app</a></li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Conspiraciones y Despertar. Todos los derechos reservados.</p>
+        <p style="margin-top: 12px;">
+            <a href="/">Inicio</a>
+            <a href="/privacy.html">Politica de Privacidad</a>
+            <a href="/terms.html">Terminos de Servicio</a>
+        </p>
+    </footer>
+</body>
+</html>
